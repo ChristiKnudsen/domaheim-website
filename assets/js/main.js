@@ -133,3 +133,10 @@ document.addEventListener("DOMContentLoaded", () => {
     btn.addEventListener("click", () => setLanguage(btn.getAttribute("data-lang-btn")));
   });
 });
+// Slow down hero video
+document.addEventListener("DOMContentLoaded", function() {
+  const video = document.querySelector(".hero-video video");
+  if (video) {
+    video.playbackRate = 0.3; // adjust speed here
+  }
+});
